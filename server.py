@@ -190,6 +190,6 @@ def sifirla():
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
     print(f"\nâœ… NexBridge Ã§alÄ±ÅŸÄ±yor!")
-    print(f"ðŸš€ Port: {port}\n")
+print(f"ðŸš€ Port: {port}\n")
 port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port, debug=False)
+app.run(host="0.0.0.0", port=port, debug=False)
